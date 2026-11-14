@@ -11,7 +11,7 @@
     <br>
     <a href="https://xiangdonglai.github.io/">Donglai Xiang</a><sup>6</sup>,
     <a href="https://shunsukesaito.github.io/">Shunsuke Saito</a><sup>1</sup>,
-    <a href="https://liuyebin.com/">Yebin Liu</a><sup>4</sup>,
+    <a href="https://liuyebin.xyz/">Yebin Liu</a><sup>4</sup>,
     <a href="https://niessnerlab.org/">Matthias Niessner</a><sup>2</sup>,
     <a href="https://justusthies.github.io/">Justus Thies</a><sup>7†</sup>
 </b></h4>
